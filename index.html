@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>Weather App</h1>
+      <p class="subtitle">Type city or use your location</p>
+    </header>
+
+    <div class="controls">
+      <input id="city-input" type="text" placeholder="Enter city (e.g. Lagos)" />
+      <button id="search-btn">Search</button>
+      <button id="loc-btn">Use My Location</button>
+    </div>
+
+    <div id="loader" class="loader hidden">Loading…</div>
+
+    <div id="weather" class="weather hidden">
+      <div class="main">
+        <img id="wicon" src="" alt="icon">
+        <div>
+          <h2 id="city-name"></h2>
+          <div id="desc" class="desc"></div>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric"><strong id="temp">--</strong><span>°C</span></div>
+        <div class="metric small">Humidity: <span id="humidity">--</span>%</div>
+        <div class="metric small">Wind: <span id="wind">--</span> m/s</div>
+        <div class="metric small">Pressure: <span id="pressure">--</span> hPa</div>
+      </div>
+
+      <div class="footer">
+        <small id="last-updated"></small>
+      </div>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+    <footer class="credit">Powered by OpenWeatherMap</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
